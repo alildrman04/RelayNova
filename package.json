@@ -4,7 +4,10 @@
   "description": "Encrypted Team Relay Challenge with FHE",
   "scripts": {
     "compile": "hardhat compile",
-    "deploy": "hardhat run scripts/deploy.js --network sepolia"
+    "deploy": "hardhat run scripts/deploy.js --network sepolia",
+    "test": "hardhat test",
+    "test:basic": "hardhat test test/RelayNova.test.js",
+    "test:advanced": "hardhat test test/RelayNovaAdvanced.test.js"
   },
   "keywords": [
     "fhe",
